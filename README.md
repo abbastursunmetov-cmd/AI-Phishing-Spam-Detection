@@ -26,6 +26,7 @@ Two machine learning algorithms were implemented:
 
 1. Logistic Regression
 2. Multinomial Naive Bayes
+   
 
 4. Model Results
 
@@ -78,7 +79,7 @@ Source:Phishing Email Dataset (https://www.kaggle.com/datasets/naserabdullahalam
 
 The dataset contains email messages labeled into two categories:
 
-- 0 — Legitimate emails
-- 1 — Spam/Phishing emails
+0 — Legitimate emails
+1 — Spam / unwanted emails (may include phishing)
 
 The dataset was cleaned and preprocessed before model training.
