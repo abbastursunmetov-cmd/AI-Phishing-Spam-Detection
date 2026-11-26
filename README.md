@@ -69,3 +69,16 @@ AI-Phishing-Spam-Detection/
 The project demonstrates how machine learning can be applied to email security.
 
 Logistic Regression performed better than Naive Bayes on the selected test dataset.
+
+9. Dataset
+
+The project uses the Phishing Email Dataset from Kaggle.
+
+Source:Phishing Email Dataset (https://www.kaggle.com/datasets/naserabdullahalam/phishing-email-dataset)
+
+The dataset contains email messages labeled into two categories:
+
+- 0 — Legitimate emails
+- 1 — Spam/Phishing emails
+
+The dataset was cleaned and preprocessed before model training.
